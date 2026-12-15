@@ -1,72 +1,72 @@
 [
   {
     "city_id": 1,
-    "city": "New York",
+    "city": "NewYork new",
     "state": "NY",
     "region": "Northeast",
-    "Updated_at": "2026-12-15T22:14:33.721+00:00"
+    "Updated_at": "2026-12-16T22:14:33.721+00:00"
   },
   {
     "city_id": 2,
-    "city": "Las Vegas",
+    "city": "LasVegas new",
     "state": "NV",
     "region": "West",
-    "Updated_at": "2026-12-15T22:14:33.721+00:00"
+    "Updated_at": "2026-12-16T22:14:33.721+00:00"
   },
   {
     "city_id": 3,
-    "city": "Chicago",
+    "city": "Chicago new",
     "state": "IL",
     "region": "Midwest",
-    "Updated_at": "2026-12-15T22:14:33.721+00:00"
+    "Updated_at": "2026-12-16T22:14:33.721+00:00"
   },
   {
     "city_id": 4,
-    "city": "Houston new",
+    "city": "Houston-new",
     "state": "TX",
     "region": "South",
-    "Updated_at": "2026-12-15T22:14:33.721+00:00"
+    "Updated_at": "2026-12-16T22:14:33.721+00:00"
   },
   {
     "city_id": 5,
-    "city": "Phoenix",
+    "city": "Phoenix new",
     "state": "AZ",
     "region": "Southwest",
-    "Updated_at": "2026-12-15T22:14:33.721+00:00"
+    "Updated_at": "2026-12-16T22:14:33.721+00:00"
   },
   {
     "city_id": 6,
-    "city": " new Philadelphia",
+    "city": "Philadelphia new",
     "state": "PA",
     "region": "Northeast",
-    "Updated_at": "2026-12-15T22:14:33.721+00:00"
+    "Updated_at": "2026-12-16T22:14:33.721+00:00"
   },
   {
     "city_id": 7,
-    "city": "San Antonio",
+    "city": "SanAntonio new",
     "state": "TX",
     "region": "South",
-    "Updated_at": "2026-12-15T22:14:33.721+00:00"
+    "Updated_at": "2026-12-16T22:14:33.721+00:00"
   },
   {
     "city_id": 8,
-    "city": "San Diego",
+    "city": "SanDiego new",
     "state": "CA",
     "region": "West",
-    "Updated_at": "2026-12-15T22:14:33.721+00:00"
+    "Updated_at": "2026-12-16T22:14:33.721+00:00"
   },
   {
     "city_id": 9,
-    "city": "Dallas add",
+    "city": "Dallas new",
     "state": "TX",
     "region": "South",
-    "Updated_at": "2026-12-15T22:14:33.721+00:00"
+    "Updated_at": "2026-12-16T22:14:33.721+00:00"
   },
   {
     "city_id": 10,
-    "city": "San Jose new",
+    "city": "SanJose new",
     "state": "CA",
     "region": "West",
-    "Updated_at": "2026-12-14T22:14:35.721+00:00"
+    "Updated_at": "2026-12-16T22:14:35.721+00:00"
   }
 ]
